@@ -16,10 +16,9 @@ Kodenya di [Rimuru-Assistant](https://github.com/Dimasskuy/Rimuru-Assistant/tree
 
 ## Kontak
 
-- Email: _(isi di sini)_
-- Instagram: _(isi di sini)_
-- X: _(isi di sini)_
-- Saluran WhatsApp: _(isi di sini)_
+- Email: _rimurubetaa@gmail.com_
+- Instagram: _dim.06__
+- Saluran WhatsApp: https://whatsapp.com/channel/0029VaCvaNgBPzjcfrTixA1U_
 
 ## Pengalaman
 
