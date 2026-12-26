@@ -4,12 +4,26 @@
 
 <br/>
 
-**Saya Dimas, bangun bot WhatsApp yang cepat, ringan, dan gampang dipakai siapa aja.**
-Fokus utama sekarang: **Rimuru Assistant** — bot serba bisa dengan downloader, RPG, stiker, dan tools harian, dwibahasa Indonesia/Inggris.
+**Saya Dimas** — bikin bot WhatsApp yang cepat, ringan, dan gampang dipakai siapa aja.
+Fokus utama sekarang: **Rimuru Assistant**, bot serba bisa dengan downloader, RPG, stiker, dan tools harian, dwibahasa Indonesia/Inggris.
 
 <br/>
 
-## Rimuru Assistant
+## Profil
+
+- **Nama:** Dimas
+- **Nama lengkap:** _isi di sini_
+- **Peran:** Bot developer & automation engineer
+- **Lokasi:** Indonesia
+- **Fokus:** WhatsApp bot · Node.js · Go · Linux
+- **Pengalaman:** _isi di sini — mulai ngoding kapan, pernah kerja di mana_
+- **Status:** Terbuka untuk kolaborasi atau proyek
+
+<br/>
+
+## Yang lagi dikerjain
+
+### Rimuru Assistant
 
 Bot WhatsApp berbasis [Baileys](https://github.com/WhiskeySockets/Baileys) dengan 298 perintah, database SQLite lokal, dan hampir semua fitur jalan tanpa layanan berbayar. Porting dari implementasi Go dengan angka dan perilaku yang dijaga tetap sama.
 
@@ -26,6 +40,27 @@ Bot WhatsApp berbasis [Baileys](https://github.com/WhiskeySockets/Baileys) denga
 
 → Kode: [`Rimuru-Assistant`](https://github.com/Dimasskuy/Rimuru-Assistant/tree/node) (branch `node`)<br/>
 → Perubahan tiap rilis: [`Rimuru-Assistant-Changelog`](https://github.com/Dimasskuy/Rimuru-Assistant-Changelog)
+
+<br/>
+
+## Portofolio
+
+### Proyek unggulan
+
+| Proyek | Peran | Teknologi | Status |
+|---|---|---|---|
+| **Rimuru Assistant** — bot WhatsApp multi-fitur | Developer | Node.js, Baileys, SQLite, FFmpeg | Rilis v3.2.9 |
+| **Rimuru Assistant (Go)** — implementasi referensi | Developer | Go | Internal |
+| **Rimuru Assistant Changelog** — catatan rilis publik | Maintainer | Markdown, Git | Aktif |
+
+<!-- Tambah baris proyek baru di tabel di atas: | Nama proyek — deskripsi singkat | Peranmu | Teknologi | Status | -->
+
+### Proyek lain
+
+- _Nama proyek_ — _deskripsi satu baris_ — `_teknologi_` — _link_
+- _Nama proyek_ — _deskripsi satu baris_ — `_teknologi_` — _link_
+
+<!-- Ganti baris miring di atas dengan proyekmu, atau hapus bagian ini kalau belum ada. -->
 
 <br/>
 
@@ -48,6 +83,18 @@ Bot WhatsApp berbasis [Baileys](https://github.com/WhiskeySockets/Baileys) denga
 - **Paritas dulu.** Fitur lama dan fitur baru harus memberi angka yang sama; kalau beda, bedanya dicatat, bukan disembunyikan.
 - **Bukti, bukan janji.** Fitur baru dianggap selesai setelah dicoba live dengan data asli.
 - **Ramah orang awam.** Teks bot jelas, tidak teknis-teknis amat, dan tersedia dalam dua bahasa.
+
+<br/>
+
+## Kontak
+
+- **Email** — _isi di sini_
+- **Instagram** — _isi di sini_
+- **X / Twitter** — _isi di sini_
+- **Saluran WhatsApp** — _isi di sini_
+- **Website / portofolio lain** — _isi di sini_
+
+<!-- Ganti baris miring dengan kontakmu. Bisa juga jadi badge: [![Email](https://img.shields.io/badge/email-...)] -->
 
 <br/>
 
