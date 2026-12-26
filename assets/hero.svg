@@ -130,16 +130,16 @@
 
   <text x="72" y="288" class="role rise r3">Bot developer · Node.js &amp; Go · WhatsApp automation</text>
 
-  <text x="72" y="322" class="note rise r4">Bikin bot WhatsApp yang ringan dan gampang dipakai siapa aja.</text>
+  <text x="72" y="322" class="note rise r4">Orang Indonesia. Ngoprek bot WhatsApp, suka yang ringan dan cepat.</text>
 
   <g class="chips">
-    <rect x="72" y="360" width="172" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="90" y="383" class="chipText">Rimuru Assistant</text>
-    <rect x="256" y="360" width="98" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="274" y="383" class="chipText">Node.js</text>
-    <rect x="366" y="360" width="56" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="384" y="383" class="chipText">Go</text>
-    <rect x="434" y="360" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="452" y="383" class="chipText">WhatsApp Bot</text>
+    <rect x="72" y="360" width="98" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="90" y="383" class="chipText">Node.js</text>
+    <rect x="182" y="360" width="56" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="200" y="383" class="chipText">Go</text>
+    <rect x="250" y="360" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="268" y="383" class="chipText">WhatsApp Bot</text>
+    <rect x="402" y="360" width="80" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="420" y="383" class="chipText">Linux</text>
   </g>
 </svg>
