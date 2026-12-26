@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Dimas — bot developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121110"/>
+      <stop offset="1" stop-color="#1B1917"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.86" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#E3A15A" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#E3A15A" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#E3A15A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E3A15A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E3A15A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#E3A15A" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .label { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; letter-spacing: 3.5px; fill: #E3A15A; }
+      .name { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 92px; font-weight: 700; fill: #EFE9DE; letter-spacing: -1.5px; }
+      .role { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 25px; fill: #CFC7BA; }
+      .note { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #8A847A; }
+      .chip { font-family: 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; fill: #ABA398; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+  <rect width="1280" height="420" fill="url(#warm)"/>
+
+  <!-- abstract node graph, right side -->
+  <g transform="translate(1015 205)" fill="none">
+    <circle r="74" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <circle r="148" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <circle r="222" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    <path d="M -148 0 C -96 -90, -30 -112, 0 -74" stroke="#E3A15A" stroke-opacity="0.45"/>
+    <path d="M 0 -74 C 62 -118, 128 -92, 148 0" stroke="#E3A15A" stroke-opacity="0.25"/>
+    <path d="M 148 0 C 118 88, 46 122, 0 74" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <path d="M 0 74 C -72 108, -128 78, -148 0" stroke="#E3A15A" stroke-opacity="0.35"/>
+    <line x1="-148" y1="0" x2="0" y2="-74" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <line x1="0" y1="-74" x2="148" y2="0" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <line x1="148" y1="0" x2="0" y2="74" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <line x1="0" y1="74" x2="-148" y2="0" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="0" cy="-74" r="9" fill="#E3A15A"/>
+    <circle cx="0" cy="-74" r="22" stroke="#E3A15A" stroke-opacity="0.25"/>
+    <circle cx="148" cy="0" r="5" fill="#ABA398"/>
+    <circle cx="103" cy="103" r="4" fill="#8A847A"/>
+    <circle cx="0" cy="74" r="5" fill="#E3A15A" fill-opacity="0.8"/>
+    <circle cx="-126" cy="74" r="4" fill="#8A847A"/>
+    <circle cx="-148" cy="0" r="5" fill="#ABA398"/>
+    <circle cx="-96" cy="-112" r="3" fill="#E3A15A" fill-opacity="0.7"/>
+  </g>
+
+  <!-- left content -->
+  <text x="72" y="86" class="label">DIMASSKUY · BOT DEVELOPER</text>
+
+  <text x="68" y="190" class="name">Dimas<tspan fill="#E3A15A">.</tspan></text>
+
+  <text x="72" y="240" class="role">Node.js &amp; Go · WhatsApp automation</text>
+  <text x="72" y="274" class="note">Bikin bot yang ringan, cepat, dan gampang dipakai siapa aja —</text>
+  <text x="72" y="298" class="note">dimulai dari Rimuru Assistant.</text>
+
+  <rect x="72" y="330" width="300" height="1" fill="url(#fade)"/>
+
+  <g transform="translate(72 352)">
+    <rect x="0" y="0" width="158" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="18" y="22" class="chip">Rimuru Assistant</text>
+    <rect x="170" y="0" width="98" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="188" y="22" class="chip">Node.js</text>
+    <rect x="280" y="0" width="62" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="298" y="22" class="chip">Go</text>
+    <rect x="354" y="0" width="104" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="372" y="22" class="chip">Baileys</text>
+  </g>
+</svg>
