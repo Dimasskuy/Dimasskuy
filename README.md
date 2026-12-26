@@ -20,8 +20,5 @@ Kodenya di [Rimuru-Assistant](https://github.com/Dimasskuy/Rimuru-Assistant/tree
 - Instagram: _dim.06__
 - Saluran WhatsApp: https://whatsapp.com/channel/0029VaCvaNgBPzjcfrTixA1U_
 
-## Pengalaman
-
-_(isi di sini kalau mau: mulai ngoding kapan, pernah kerja di mana)_
 
 <!-- Mau nambah hobi atau hal lain? Tulis aja di bawah, atau hapus bagian Pengalaman kalau belum kepake. -->
