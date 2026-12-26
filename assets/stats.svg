@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="152" viewBox="0 0 1280 152" role="img" aria-label="Angka singkat proyek">
+  <defs>
+    <style>
+      .num { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 700; fill: #EFE9DE; letter-spacing: -1px; }
+      .lbl { font-family: 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; fill: #8A847A; letter-spacing: 0.6px; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="151" rx="16" fill="#161412" stroke="#FFFFFF" stroke-opacity="0.075"/>
+
+  <line x1="338" y1="34" x2="338" y2="118" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <line x1="638" y1="34" x2="638" y2="118" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <line x1="938" y1="34" x2="938" y2="118" stroke="#FFFFFF" stroke-opacity="0.07"/>
+
+  <text x="72" y="84" class="num">298</text>
+  <text x="72" y="110" class="lbl">perintah</text>
+
+  <text x="378" y="84" class="num">471</text>
+  <text x="378" y="110" class="lbl">test otomatis</text>
+
+  <text x="678" y="84" class="num">71</text>
+  <text x="678" y="110" class="lbl">commit di branch node</text>
+
+  <text x="978" y="84" class="num" style="fill:#E3A15A">v3.2.9</text>
+  <text x="978" y="110" class="lbl">rilis terakhir</text>
+</svg>

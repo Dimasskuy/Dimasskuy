@@ -1,77 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Dimas — bot developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Dimas — bot developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#121110"/>
-      <stop offset="1" stop-color="#1B1917"/>
+      <stop offset="0" stop-color="#111010"/>
+      <stop offset="1" stop-color="#1A1816"/>
     </linearGradient>
-    <radialGradient id="warm" cx="0.86" cy="0.18" r="0.7">
-      <stop offset="0" stop-color="#E3A15A" stop-opacity="0.16"/>
-      <stop offset="0.55" stop-color="#E3A15A" stop-opacity="0.03"/>
+    <radialGradient id="warm" cx="0.83" cy="0.22" r="0.62">
+      <stop offset="0" stop-color="#E3A15A" stop-opacity="0.13"/>
+      <stop offset="0.55" stop-color="#E3A15A" stop-opacity="0.025"/>
       <stop offset="1" stop-color="#E3A15A" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E3A15A" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#E3A15A" stop-opacity="0.9"/>
+    <linearGradient id="fadeLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E3A15A" stop-opacity="0.95"/>
+      <stop offset="0.72" stop-color="#E3A15A" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#E3A15A" stop-opacity="0"/>
     </linearGradient>
     <style>
-      .label { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; letter-spacing: 3.5px; fill: #E3A15A; }
-      .name { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 92px; font-weight: 700; fill: #EFE9DE; letter-spacing: -1.5px; }
-      .role { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 25px; fill: #CFC7BA; }
+      .label { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; letter-spacing: 3.5px; fill: #E3A15A; }
+      .name { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 104px; font-weight: 700; fill: #EFE9DE; letter-spacing: -2px; }
+      .role { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 25px; fill: #D6CEC1; }
       .note { font-family: 'DejaVu Sans', 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #8A847A; }
-      .chip { font-family: 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; fill: #ABA398; letter-spacing: 1px; }
+      .chipText { font-family: 'DejaVu Sans Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; fill: #ABA398; letter-spacing: 0.5px; }
+
+      .rise { opacity: 0; animation: rise 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .r1 { animation-delay: 0.08s; }
+      .r2 { animation-delay: 0.2s; }
+      .r3 { animation-delay: 0.36s; }
+      .r4 { animation-delay: 0.48s; }
+      .rule { transform-box: fill-box; transform-origin: 0% 50%; animation: draw 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.42s both; }
+      .chips { opacity: 0; animation: rise 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.62s forwards; }
+
+      .edgeBase { stroke: #FFFFFF; stroke-opacity: 0.075; stroke-width: 1.2; fill: none; }
+      .edgeFlow { stroke: #E3A15A; stroke-opacity: 0.85; stroke-width: 1.6; fill: none; stroke-linecap: round;
+                  stroke-dasharray: 5 118; animation: flow 5.2s linear infinite; }
+      .f2 { animation-duration: 6.6s; animation-delay: -1.8s; }
+      .f3 { animation-duration: 4.6s; animation-delay: -3.1s; }
+      .f4 { animation-duration: 7.4s; animation-delay: -2.2s; }
+      .f5 { animation-duration: 5.8s; animation-delay: -4.4s; }
+
+      .ring { animation: breathe 7s ease-in-out infinite alternate; }
+      .ring2 { animation: breathe 9s ease-in-out infinite alternate-reverse; }
+      .node { transform-box: fill-box; transform-origin: center; animation: nodepulse 3.8s ease-in-out infinite alternate; }
+      .n2 { animation-duration: 4.9s; animation-delay: -1.2s; }
+      .n3 { animation-duration: 5.6s; animation-delay: -2.4s; }
+      .n4 { animation-duration: 4.3s; animation-delay: -0.7s; }
+
+      .orbit { transform-origin: 1016px 218px; animation: spin 22s linear infinite; }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes draw {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -123; }
+      }
+      @keyframes breathe {
+        from { opacity: 0.35; }
+        to { opacity: 0.85; }
+      }
+      @keyframes nodepulse {
+        from { opacity: 0.62; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1.12); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rise, .rule, .chips, .edgeFlow, .ring, .ring2, .node, .orbit { animation: none; opacity: 1; transform: none; }
+      }
     </style>
   </defs>
 
-  <rect width="1280" height="420" fill="url(#bg)"/>
-  <rect width="1280" height="420" fill="url(#grid)"/>
-  <rect width="1280" height="420" fill="url(#warm)"/>
+  <rect width="1280" height="440" fill="url(#bg)"/>
+  <rect width="1280" height="440" fill="url(#grid)"/>
+  <rect width="1280" height="440" fill="url(#warm)"/>
 
-  <!-- abstract node graph, right side -->
-  <g transform="translate(1015 205)" fill="none">
-    <circle r="74" stroke="#FFFFFF" stroke-opacity="0.06"/>
-    <circle r="148" stroke="#FFFFFF" stroke-opacity="0.05"/>
-    <circle r="222" stroke="#FFFFFF" stroke-opacity="0.04"/>
-    <path d="M -148 0 C -96 -90, -30 -112, 0 -74" stroke="#E3A15A" stroke-opacity="0.45"/>
-    <path d="M 0 -74 C 62 -118, 128 -92, 148 0" stroke="#E3A15A" stroke-opacity="0.25"/>
-    <path d="M 148 0 C 118 88, 46 122, 0 74" stroke="#FFFFFF" stroke-opacity="0.10"/>
-    <path d="M 0 74 C -72 108, -128 78, -148 0" stroke="#E3A15A" stroke-opacity="0.35"/>
-    <line x1="-148" y1="0" x2="0" y2="-74" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <line x1="0" y1="-74" x2="148" y2="0" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <line x1="148" y1="0" x2="0" y2="74" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <line x1="0" y1="74" x2="-148" y2="0" stroke="#FFFFFF" stroke-opacity="0.08"/>
-    <circle cx="0" cy="-74" r="9" fill="#E3A15A"/>
-    <circle cx="0" cy="-74" r="22" stroke="#E3A15A" stroke-opacity="0.25"/>
-    <circle cx="148" cy="0" r="5" fill="#ABA398"/>
-    <circle cx="103" cy="103" r="4" fill="#8A847A"/>
-    <circle cx="0" cy="74" r="5" fill="#E3A15A" fill-opacity="0.8"/>
-    <circle cx="-126" cy="74" r="4" fill="#8A847A"/>
-    <circle cx="-148" cy="0" r="5" fill="#ABA398"/>
-    <circle cx="-96" cy="-112" r="3" fill="#E3A15A" fill-opacity="0.7"/>
+  <!-- constellation, right -->
+  <g transform="translate(1016 218)">
+    <circle class="ring" r="168" stroke="#FFFFFF" stroke-opacity="0.055" fill="none"/>
+    <circle class="ring2" r="210" stroke="#FFFFFF" stroke-opacity="0.035" fill="none"/>
   </g>
 
-  <!-- left content -->
-  <text x="72" y="86" class="label">DIMASSKUY · BOT DEVELOPER</text>
+  <g transform="translate(1016 218) scale(1.14)">
 
-  <text x="68" y="190" class="name">Dimas<tspan fill="#E3A15A">.</tspan></text>
+    <path class="edgeBase" d="M 0 -72 Q 92 -56 147 0"/>
+    <path class="edgeBase" d="M 147 0 Q 106 82 54 85"/>
+    <path class="edgeBase" d="M 54 85 Q -22 100 -56 81"/>
+    <path class="edgeBase" d="M -56 81 Q -116 40 -136 -15"/>
+    <path class="edgeBase" d="M -136 -15 Q -86 -82 0 -72"/>
+    <path class="edgeBase" d="M 0 -72 Q 42 -32 0 0" stroke-opacity="0.05"/>
 
-  <text x="72" y="240" class="role">Node.js &amp; Go · WhatsApp automation</text>
-  <text x="72" y="274" class="note">Bikin bot yang ringan, cepat, dan gampang dipakai siapa aja —</text>
-  <text x="72" y="298" class="note">dimulai dari Rimuru Assistant.</text>
+    <path class="edgeFlow" d="M 0 -72 Q 92 -56 147 0"/>
+    <path class="edgeFlow f2" d="M 147 0 Q 106 82 54 85"/>
+    <path class="edgeFlow f3" d="M 54 85 Q -22 100 -56 81"/>
+    <path class="edgeFlow f4" d="M -56 81 Q -116 40 -136 -15"/>
+    <path class="edgeFlow f5" d="M -136 -15 Q -86 -82 0 -72"/>
 
-  <rect x="72" y="330" width="300" height="1" fill="url(#fade)"/>
+    <circle class="node" cx="0" cy="-72" r="8" fill="#E3A15A"/>
+    <circle cx="0" cy="-72" r="20" fill="none" stroke="#E3A15A" stroke-opacity="0.22"/>
+    <circle class="node n2" cx="147" cy="0" r="5" fill="#CFC7BA"/>
+    <circle class="node n3" cx="54" cy="85" r="5" fill="#E3A15A" fill-opacity="0.85"/>
+    <circle class="node n4" cx="-56" cy="81" r="4" fill="#8A847A"/>
+    <circle class="node n2" cx="-136" cy="-15" r="5" fill="#ABA398"/>
+    <circle class="node n3" cx="86" cy="-44" r="3" fill="#E3A15A" fill-opacity="0.6"/>
+    <circle class="node n4" cx="-30" cy="-108" r="3" fill="#8A847A"/>
+    <circle cx="0" cy="0" r="3" fill="#EFE9DE" fill-opacity="0.5"/>
+  </g>
 
-  <g transform="translate(72 352)">
-    <rect x="0" y="0" width="158" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="18" y="22" class="chip">Rimuru Assistant</text>
-    <rect x="170" y="0" width="98" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="188" y="22" class="chip">Node.js</text>
-    <rect x="280" y="0" width="62" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="298" y="22" class="chip">Go</text>
-    <rect x="354" y="0" width="104" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
-    <text x="372" y="22" class="chip">Baileys</text>
+  <!-- slow orbit dot on the outer ring -->
+  <g class="orbit">
+    <circle cx="1016" cy="8" r="3" fill="#E3A15A" fill-opacity="0.75"/>
+  </g>
+
+  <!-- text -->
+  <text x="72" y="86" class="label rise r1">DIMASSKUY</text>
+
+  <text x="68" y="210" class="name rise r2">Dimas<tspan fill="#E3A15A">.</tspan></text>
+
+  <rect class="rule" x="72" y="238" width="360" height="3" rx="1.5" fill="url(#fadeLine)"/>
+
+  <text x="72" y="288" class="role rise r3">Bot developer · Node.js &amp; Go · WhatsApp automation</text>
+
+  <text x="72" y="322" class="note rise r4">Bikin bot WhatsApp yang ringan dan gampang dipakai siapa aja.</text>
+
+  <g class="chips">
+    <rect x="72" y="360" width="172" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="90" y="383" class="chipText">Rimuru Assistant</text>
+    <rect x="256" y="360" width="98" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="274" y="383" class="chipText">Node.js</text>
+    <rect x="366" y="360" width="56" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="384" y="383" class="chipText">Go</text>
+    <rect x="434" y="360" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="452" y="383" class="chipText">WhatsApp Bot</text>
   </g>
 </svg>
